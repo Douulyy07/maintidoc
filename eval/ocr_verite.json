@@ -1,0 +1,4 @@
+{
+ "proc_calibration_perf_a_v1": {"3": ["Étapes de la calibration", "tubulure de test", "auto-test", "100 mL/h", "stabilisation", "±5 %", "500 mL/h", "capteur de pression", "manomètre étalon", "fiche de résultats", "Purger la tubulure", "configuration d'usage"]},
+ "proc_nettoyage_capteurs_mon": {"3": ["Procédure par accessoire", "Capteur SpO2", "Câble patient ECG", "Sonde de température", "après chaque utilisation", "Contrôler visuellement", "Consigner tout accessoire écarté", "Inspection de la gaine", "broches droites", "registre de maintenance", "ticket de maintenance", "Un accessoire douteux est remplacé"]}
+}

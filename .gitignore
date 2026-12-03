@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.key
+*.pyc
+
+# L2
+.env
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+photos_test/
+
+.venv/

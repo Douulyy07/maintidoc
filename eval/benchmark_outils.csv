@@ -1,0 +1,6 @@
+composant,option,qualite,temps,memoire,licence,decision
+OCR,tesseract (fra),21/24 mots de référence retrouvés (2 pages scannées),3 s pour les 2 pages,A_MESURER,Apache 2.0,A_DECIDER
+OCR,easyocr,A_MESURER,A_MESURER,A_MESURER,Apache 2.0,A_DECIDER
+Encodeur texte-image,clip-ViT-B-32 + multilingual-v1,A_MESURER,A_MESURER,A_MESURER,A_VERIFIER,A_DECIDER
+Encodeur texte-image,xlm-roberta-base-ViT-B-32 (laion5b),A_MESURER,A_MESURER,A_MESURER,A_VERIFIER,A_DECIDER
+Encodeur texte-image,ViT-B-32 laion2b (TP anglophone),A_MESURER,A_MESURER,A_MESURER,A_VERIFIER,A_DECIDER

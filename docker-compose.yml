@@ -1,0 +1,8 @@
+services:
+  qdrant:
+    # À figer : après `docker compose up`, relever la version (GET http://localhost:6333/) et la mettre ici.
+    image: qdrant/qdrant:latest
+    ports: ["6333:6333"]
+    volumes: ["qdrant_data:/qdrant/storage"]
+volumes:
+  qdrant_data:

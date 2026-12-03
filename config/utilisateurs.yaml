@@ -1,0 +1,12 @@
+# Utilisateurs fictifs. Un utilisateur voit un document si au moins un de ses
+# groupes figure dans la colonne groupe_acces de inventaire.csv.
+utilisateurs:
+  tech_pompes:
+    nom: "Karim (technicien pompes)"
+    groupes: [techniciens_perfusion]
+  tech_moniteurs:
+    nom: "Salma (technicienne moniteurs)"
+    groupes: [techniciens_monitorage]
+  responsable:
+    nom: "Responsable maintenance"
+    groupes: [responsables]

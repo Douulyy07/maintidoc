@@ -1,0 +1,11 @@
+question,document_id,page
+Où sont les voyants et l'écran de la pompe InfuPro 300 ?,manuel_perf_a,18
+Montre le panneau avant de la pompe InfuPro 500,manuel_perf_b,19
+Quelle est la disposition du panneau avant du moniteur VitaScan M200 ?,manuel_mon_a,16
+Où se trouvent les voyants du moniteur VitaScan M400 ?,manuel_mon_b,17
+Schéma du banc de test pour la calibration de la pompe,proc_calibration_perf_a_v2,2
+Schéma de la face arrière pour remplacer la batterie d'une pompe,proc_remplacement_batterie_perf,1
+Schéma de connectique du moniteur VitaScan M200,schema_connectique_mon_a,1
+Schéma électrique de l'InfuPro 500,schema_electrique_perf_b,1
+Repérage du capteur SpO2 et des électrodes ECG,proc_nettoyage_capteurs_mon,2
+Schéma du mécanisme d'entraînement de l'InfuPro 300,schema_mecanisme_perf_a,1
